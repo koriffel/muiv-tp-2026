@@ -48,6 +48,7 @@ class Draw(Visual):
         self.down = False
         self.previous = None
         self.switch(False)
+        self.root.update_idletasks()
         super().refresh()
 
     def inside(self, e):
